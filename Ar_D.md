@@ -1,0 +1,1 @@
+Welcome to the Free-Resources-For-Shotcut wiki! I am Arpit who created this repository to provide all free resources for shotcut and you can also check my resource on my [website.](https://arpitdutt.wixsite.com/arpitdutt/resources)
